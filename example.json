@@ -1,0 +1,46 @@
+{
+  "request": {
+    "plots": [
+      "east",
+      "west"
+    ],
+    "applicants": [
+      {
+        "id": "first",
+        "ranked_plots": [
+          "east",
+          "west"
+        ]
+      },
+      {
+        "id": "second",
+        "ranked_plots": [
+          "east"
+        ]
+      },
+      {
+        "id": "third",
+        "ranked_plots": [
+          "east"
+        ]
+      }
+    ]
+  },
+  "result": {
+    "assignments": [
+      {
+        "applicant": "first",
+        "plot": "west",
+        "preference_rank": 2
+      },
+      {
+        "applicant": "second",
+        "plot": "east",
+        "preference_rank": 1
+      }
+    ],
+    "unmatched": [
+      "third"
+    ]
+  }
+}
